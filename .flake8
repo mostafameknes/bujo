@@ -1,0 +1,7 @@
+[flake8]
+# PEP 8 : 79 caractères par ligne au maximum.
+max-line-length = 79
+# flake8-docstrings : exige une docstring sur chaque module, classe,
+# fonction et méthode publique (convention PEP 257).
+docstring-convention = pep257
+exclude = .git,__pycache__,.venv,build,dist,docs
