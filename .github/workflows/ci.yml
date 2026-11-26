@@ -1,0 +1,32 @@
+name: CI
+
+# Exécuté à chaque push et à chaque Pull Request, sur toutes les branches.
+on:
+  push:
+  pull_request:
+
+jobs:
+  qualite:
+    name: PEP 8, docstrings et tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Vérifier PEP 8 et les docstrings (flake8)
+        run: flake8 bujo tests
+
+      - name: Lancer les tests unitaires (pytest)
+        run: pytest --cov=bujo --cov-report=term-missing
