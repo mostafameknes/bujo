@@ -1,6 +1,6 @@
 # bujo — bibliothèque Python de Bullet Journal
 
-![CI](https://github.com/UTILISATEUR/bujo/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mostafameknes/bujo/actions/workflows/ci.yml/badge.svg)
 
 Bibliothèque Python pour gérer les entrées d'un Bullet Journal (tâches,
 événements, notes), leur cycle de vie et leur organisation en logs.
@@ -10,7 +10,7 @@ Bibliothèque Python pour gérer les entrées d'un Bullet Journal (tâches,
 Le projet utilise Python 3.12 et un environnement conda.
 
 ```bash
-git clone https://github.com/UTILISATEUR/bujo.git
+git clone https://github.com/mostafameknes/bujo.git
 cd bujo
 conda create -n bujo python=3.12
 conda activate bujo
